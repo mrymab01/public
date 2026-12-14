@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISET Bizerte - Guide & Plan Officiel</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">ISET <span>Bizerte</span></div>
+        <ul class="nav-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#sections">Les Sections</a></li>
+          <li><a href="#plan">Plan de la Fac</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Section Accueil (Hero) -->
+    <section id="accueil" class="hero">
+      <div class="hero-overlay">
+        <h1>Institut Supérieur des Études Technologiques de Bizerte</h1>
+        <p>
+          Découvrez nos départements, explorez le plan officiel du campus et
+          visitez les espaces étudiants.
+        </p>
+        <a href="#plan" class="btn-primary">Explorer le Plan de la Fac</a>
+      </div>
+    </section>
+
+    <!-- Section Les Départements / Sections -->
+    <section id="sections" class="container">
+      <h2 class="section-title">Les Départements & Sections</h2>
+      <p class="section-subtitle">
+        Les 5 départements académiques de l'ISET Bizerte
+      </p>
+
+      <div class="cards-grid">
+        <!-- TI -->
+        <div class="card">
+          <img
+            src="info.jpeg"
+            alt="Département Technologies de l'Informatique"
+          />
+          <div class="card-content">
+            <h3>Technologies de l'Informatique (TI)</h3>
+            <p>
+              Formation axée sur le génie logiciel, le développement web/mobile
+              et les réseaux.
+            </p>
+            <ul>
+              <li>Développement des Systèmes d'Information (DSI)</li>
+              <li>Réseaux et Services Informatiques (RSI)</li>
+              <li>Multimédia et Développement Web (MDW)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GE -->
+        <div class="card">
+          <img src="electrique.jpeg" alt="Département Génie Électrique" />
+          <div class="card-content">
+            <h3>Génie Électrique (GE)</h3>
+            <p>
+              Spécialisation dans l'automatisme, l'électronique industrielle et
+              l'énergie.
+            </p>
+            <ul>
+              <li>Automatisme et Informatique Industrielle (AII)</li>
+              <li>Électronique Industrielle (EI)</li>
+              <li>Électricité Industrielle</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GP -->
+        <div class="card">
+          <img src="procedes.jpeg" alt="Département Génie des Procédés" />
+          <div class="card-content">
+            <h3>Génie des Procédés (GP)</h3>
+            <p>
+              Maîtrise des procédés chimiques, agroalimentaires et
+              environnementaux.
+            </p>
+            <ul>
+              <li>Procédés Chimiques</li>
+              <li>Procédés Agroalimentaires</li>
+              <li>Qualité, Hygiène, Sécurité et Environnement (QHSE)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SEG -->
+        <div class="card">
+          <img
+            src="economie.jpeg"
+            alt="Département Sciences Économiques et de Gestion"
+          />
+          <div class="card-content">
+            <h3>Sciences Économiques et de Gestion</h3>
+            <p>
+              Formation en management, finance, comptabilité et marketing
+              digital.
+            </p>
+            <ul>
+              <li>Comptabilité et Finance</li>
+              <li>Management et Administration des Affaires</li>
+              <li>Marketing et Commerce International</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GM -->
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80"
+            alt="Département Génie Mécanique"
+          />
+          <div class="card-content">
+            <h3>Génie Mécanique (GM)</h3>
+            <p>
+              Conception mécanique, fabrication industrielle et maintenance des
+              systèmes.
+            </p>
+            <ul>
+              <li>Construction et Fabrication Mécanique (CFM)</li>
+              <li>Maintenance Industrielle (MI)</li>
+              <li>Mécatronique</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Plan Officiel de la Fac -->
+    <section id="plan" class="plan-section">
+      <div class="container">
+        <h2 class="section-title">Plan Officiel de l'ISET Bizerte</h2>
+        <p class="section-subtitle">
+          Aperçu du plan général du campus avec ses différents secteurs et blocs
+        </p>
+
+        <div class="plan-wrapper-official">
+         
+          <div class="plan-image-box">
+            <img
+              src="plan.jpeg"
+              alt="Plan Officiel ISET Bizerte"
+              class="real-plan-img"
+            />
+          </div>
+
+        
+          <div class="plan-quick-links">
+            <h3>les élements du l'ISET</h3>
+            <div class="quick-grid">
+              <button onclick="showLocation('admin')">
+                🏢 Accueil & Administration
+              </button>
+              <button onclick="showLocation('biblio')">📚 Bibliothèque</button>
+              <button onclick="showLocation('ti')">
+                💻 Secteur IT (Informatique)
+              </button>
+              <button onclick="showLocation('ge')">
+                ⚡ Secteur Technique (Électrique)
+              </button>
+              <button onclick="showLocation('seg')">📊 Secteur Économie</button>
+              <button onclick="showLocation('gp')">
+                🧪 Secteur Génie de Procédés
+              </button>
+              <button onclick="showLocation('buvette')">
+                ☕ Buvette & Terrain
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="location-details-container" style="margin-top: 30px">
+          <div class="location-details" id="location-box">
+            <img id="loc-img" src="imagesallée.jpg.jpeg" alt="Aperçu du lieu" />
+            <div class="loc-info">
+              <span class="badge" id="loc-zone">Axe Central</span>
+              <h3 id="loc-title">Allée Principale Couverte</h3>
+              <p id="loc-desc">
+                L'artère principale de l'institut reliant l'administration, les
+                services étudiants et les différents blocs pédagogiques.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerie Photos -->
+    <section id="galerie" class="container">
+      <h2 class="section-title">Galerie du Campus</h2>
+      <p class="section-subtitle">
+        Immersion en images au sein de l'ISET Bizerte
+      </p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="imagesallée.jpg.jpeg" alt="Allée principale" /><span
+            >Allée Principale</span
+          >
+        </div>
+        <div class="gallery-item">
+          <img src="imagesadministration.jpeg" alt="Administration" /><span
+            >Administration</span
+          >
+        </div>
+        <div class="gallery-item">
+          <img src="imagesscolarite.jpeg" alt="Scolarité" /><span
+            >Service Scolarité</span
+          >
+        </div>
+        <div class="gallery-item">
+          <img src="bibliotheque.jpeg" alt="Bibliothèque" /><span
+            >Bibliothèque</span
+          >
+        </div>
+        <div class="gallery-item">
+          <img src="cour.jpeg" alt="Cour centrale" /><span>Cour Centrale</span>
+        </div>
+        <div class="gallery-item">
+          <img src="imagesbuvette.jpeg" alt="Buvette" /><span>Buvette</span>
+        </div>
+        <div class="gallery-item">
+          <img src="photocopie.jpeg" alt="Photocopie et IEEE" /><span
+            >Salle de Photocopie & Clubs</span
+          >
+        </div>
+        <div class="gallery-item">
+          <img src="infirmerie.jpeg" alt="Infirmerie" /><span>Infirmerie</span>
+        </div>
+        <div class="gallery-item">
+          <img src="preiere.jpeg" alt="Salle de prière" /><span
+            >Salle de Prière</span
+          >
+        </div>
+        <div class="gallery-item">
+          <img src="couloir.jpeg" alt="Couloirs" /><span
+            >Espaces Étudiants</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>©️ 2026 - Guide Étudiant ISET Bizerte</p>
+      <p>
+        created by : amen allah najehi & hamza ousji & amen allah tlili & mariem
+        abessi
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
